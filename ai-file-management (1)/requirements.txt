@@ -1,0 +1,25 @@
+# requirements.txt for ai-file-management
+# This project is primarily a Next.js (Node) app. There are no Python runtime
+# dependencies required to run the frontend. If you need Python tools for
+# scripts or processing, add them below (one per line) and then run:
+#   pip install -r requirements.txt
+
+# Example entries (commented):
+# requests==2.31.0
+# pandas==2.2.2
+
+# Recommended Python packages for file-processing utilities and development.
+# Adjust versions as needed. These are fairly recent, but pin if you require
+# reproducible installs.
+requests==2.31.0
+Pillow==12.0.0
+tqdm==4.66.1
+watchdog==3.0.0
+
+# Dev / tooling (optional)
+pytest==8.4.2
+black==24.3.0
+isort==5.12.0
+mypy==1.8.0
+
+# If you prefer no Python deps, remove the lines above and keep only comments.
